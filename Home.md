@@ -10,3 +10,5 @@ GIST에 여러 공지들을 하나의 장소에서 볼 수 있게 하기 위한 
 [Shiwon Park](https://github.com/siwonpada) (2023 spring ~)  
 [GanghyeonSeo](https://github.com/GanghyeonSeo) (2023 winter ~)  
 
+***
+참고: 시간표기에서 2023 겨울학기는 2022.12-2023.3을 지칭한다.
