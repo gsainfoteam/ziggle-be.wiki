@@ -18,7 +18,13 @@ ver 1 완성 및 공개
 안정화 작업 및 버그 수정
 
 ## 2024 봄학기
-Groups 연결계획 및 진행, infoteam 인원들의 data engneering 수업을 들으며, AI관련 기능들을 추기
+Groups 연결계획 및 진행, infoteam 인원들의 data engneering 수업을 들으며, AI관련 기능들을 추가.
 
 ## 2024 여름학기
-Group 연결 및 버그수정
+Groups 연결 및 버그수정.
+
+## 2024 가을학기
+Groups 연결에 의해 프엔에서 오는 변경사항 수정 및 자잘한 버그 수정.
+
+## 2024 겨울학기
+진행중.
