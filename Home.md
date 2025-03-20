@@ -4,11 +4,3 @@ GIST에 여러 공지들을 하나의 장소에서 볼 수 있게 하기 위한 
 
 ## Caution
 해당 프로젝트를 완전히 이해하기 위해서는 Infoteam-IdP와 Groups에 대한 이해가 선행되어야 한다.
-
-## People
-본 프로젝트를 진행하거나, 하고 있는 인원이다. (나중에 참여한 인원은 스스로 적어놓도록 하자.)  
-[Shiwon Park](https://github.com/siwonpada) (2023 spring ~)  
-[GanghyeonSeo](https://github.com/GanghyeonSeo) (2023 winter ~)  
-
-***
-참고: 시간표기에서 2023 겨울학기는 2023.12-2024.3을 지칭한다.
