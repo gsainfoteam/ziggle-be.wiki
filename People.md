@@ -3,3 +3,9 @@
 # 2023 ~
 [Shiwon Park](https://github.com/siwonpada) (2023 spring ~)  
 [GanghyeonSeo](https://github.com/GanghyeonSeo) (2023 winter ~)  
+
+# 2024 ~
+[SungHwan Kim](https://github.com/kshmaker) (2024 fall ~)
+
+# 2025 ~
+[Dohyun Kim](https://github.com/dohyun06) (2025 spring ~)
